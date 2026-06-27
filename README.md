@@ -16,7 +16,7 @@ This project transitions from a traditional RAG-based search architecture to a s
 * **Training Framework:** Unsloth, TRL, HuggingFace
 * **Quantization:** GGUF (via llama.cpp)
 * **Inference:** Ollama
-
+[Download the fine-tuned GGUF model here](https://huggingface.co/aarushsoni711/Banking_Assistant_SLM)
 ## Getting Started
 1. **Clone the repository:**
    `git clone https://github.com/YOUR_USERNAME/banking-ai-assistant.git`
